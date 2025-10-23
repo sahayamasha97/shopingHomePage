@@ -11,7 +11,7 @@ function Products() {
 
   return (
 
-    <>
+    <div>
 
       <div className='pt-10 bg-blue-300'>
 
@@ -79,7 +79,7 @@ function Products() {
 
       </div>
 
-    </>
+    </div>
 
 
 
